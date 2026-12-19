@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Understanding Creativity: From Human Cognition to Large Language Models | Yadollah Yaghoobzadeh</title>
+  <meta name="description" content="A short version of my WSS talk with discussion questions and related papers.">
+  <link rel="stylesheet" href="homepage.css?v=20261219">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="monogram" href="./" aria-label="Yadollah Yaghoobzadeh home">Y<span>/</span>Y</a>
+    <nav aria-label="Primary navigation">
+      <a href="index.html#research">Research</a>
+      <a href="index.html#publications">Papers</a>
+      <a href="index.html#notes">Writing</a>
+      <a href="index.html#teaching">Teaching</a>
+      <a href="index.html#group">Group</a>
+      <a href="index.html#about">About</a>
+      <a href="yaghoobzadeh_cv.pdf">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="reading wrap">
+    <article>
+      <p class="eyebrow">WSS · Fall 2026 · Talk notes</p>
+      <h1>Understanding Creativity: From Human Cognition to Large Language Models</h1>
+      <p class="byline">Yadollah Yaghoobzadeh</p>
+
+      <p class="intro">Two writers submit the same poem. One learned it by heart. The other arrived at it independently. Would you give them the same score for creativity?</p>
+      <p>A literary prize, a psychology experiment and an engineer comparing two models might each need a different answer. In this talk I use three questions to move between the work we see and the process that produced it.</p>
+      <h2>What is new, and to whom?</h2>
+      <p>A child may discover a solution that appears in every textbook. Margaret Boden calls an idea that is new to its creator psychologically creative, and reserves historical creativity for an idea that is new in human history. For a language model we rarely have a complete record of everything it has encountered. We can make a more precise claim by naming the collection or set of earlier answers we compare against.</p>
+      <p><strong>Discuss.</strong> If a model invents a plausible Persian proverb, when should we reward it? How does the answer change if the user asked for a proverb their grandparents would recognize? See <a href="https://aclanthology.org/2026.eacl-long.241/">FFE-Hallu</a>.</p>
+      <h2>What did the writer have to discover?</h2>
+      <p>Consider the sentence “I still buy two tickets for the trip home.” One writer might recall it. Another might have searched for a way to suggest grief through an everyday action. A useful experiment changes the assignment and asks which parts of the idea survive.</p>
+      <p><strong>Discuss.</strong> Can you preserve the feeling while removing travel from the sentence? Can you keep the tickets and reverse the feeling? <a href="two-tickets.html">Read three possible versions</a>.</p>
+      <h2>How much ground did the model cover?</h2>
+      <p>Choosing the best poem out of ten tells us something about the best result we can get with that budget. Reading the other nine tells us whether the model pursued different ideas. For a person who wants a writing partner, those nine may matter just as much.</p>
+      <p>In <a href="https://www.preprints.org/manuscript/202611.2508">UNMODE</a>, we sample from the current model, train it to lower the probability of those answers and sample again. The more often an answer appears, the more chances the procedure has to act on it. We evaluate the diversity and usefulness of the resulting sets of answers separately.</p>
+      <p><strong>Discuss.</strong> If a system supplies ten different ideas and a person recognizes the one worth pursuing, whose creative contribution does a score for the final poem capture?</p>
+      <p class="related">Try the <a href="tehran-exercise.html">bilingual classroom exercise</a> or read <a href="freshness.html">what readers noticed in Persian poetry</a>.</p>
+    </article>
+    <a class="return" href="index.html#teaching">← Talks and teaching materials</a>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Contact</h2>
+        <p>Yadollah Yaghoobzadeh · <span lang="fa" dir="rtl">یداله یعقوب‌زاده</span><br>
+        y.[last name]@ut.ac.ir</p>
+      </div>
+      <div class="actions">
+        <a href="https://www.linkedin.com/in/yyaghoobzadeh">LinkedIn</a>
+        <a href="https://github.com/yyaghoobzadeh">GitHub</a>
+        <a href="https://www.researchgate.net/profile/Yadollah_Yaghoobzadeh">ResearchGate</a>
+        <a href="https://scholar.google.com/citations?user=TvGqaqAAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="yaghoobzadeh_cv.pdf">CV</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

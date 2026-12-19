@@ -3,20 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yadollah Yaghoobzadeh | NLP and Language Models</title>
-  <meta name="description" content="Yadollah Yaghoobzadeh, assistant professor at the University of Tehran. Research on language models, creativity, and natural language processing.">
-  <link rel="stylesheet" href="homepage.css">
+  <title>Yadollah Yaghoobzadeh | Creativity and Language Models</title>
+  <meta name="description" content="University of Tehran and TeIAS LLM Lab. Research on creativity in humans and language models, Persian literature, cultural knowledge and response diversity.">
+  <link rel="stylesheet" href="homepage.css?v=20261219">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header wrap">
     <a class="monogram" href="./" aria-label="Yadollah Yaghoobzadeh home">Y<span>/</span>Y</a>
     <nav aria-label="Primary navigation">
-      <a href="#about">About</a>
       <a href="#research">Research</a>
+      <a href="#publications">Papers</a>
+      <a href="#notes">Writing</a>
       <a href="#teaching">Teaching</a>
+      <a href="#group">Group</a>
+      <a href="#about">About</a>
       <a href="yaghoobzadeh_cv.pdf">CV</a>
-      <a href="contact.html">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -25,46 +28,172 @@
       <div>
         <p class="eyebrow">University of Tehran · TeIAS LLM Lab</p>
         <h1 id="name">Yadollah <em>Yaghoobzadeh</em></h1>
-        <p class="lede">I study large language models, with a focus on how they generate original ideas and how to make their outputs more creative and diverse.</p>
+        <p class="lede">I study creativity in humans and large language models. My work on Persian poetry asks how a poem can sound predictable even when its phrasing is new.</p>
         <div class="actions">
-          <a class="button" href="#research">Explore research</a>
+          <a class="button" href="#research">Explore my research</a>
           <a href="https://scholar.google.com/citations?user=TvGqaqAAAAAJ&amp;hl=en">Google Scholar</a>
         </div>
       </div>
-      <img class="hero-art" src="assets/language-network-hero.webp" alt="">
+      <img class="hero-art" src="assets/language-network-hero.webp" alt="" width="800" height="800">
     </section>
 
     <section class="section wrap" id="research">
-      <p class="eyebrow">Research</p>
-      <h2>Creativity in <em>LLMs</em></h2>
+      <p class="eyebrow">Research statement</p>
+      <h2>How does a familiar idea <em>become new?</em></h2>
+      <p class="statement">Imagine two people writing the same line of verse. One recalls it from childhood. The other spends an afternoon finding the right image. A reader sees the same words. What evidence would let us tell the two processes apart in a language model?</p>
+      <p>My group studies the range of ideas a model generates, the cultural knowledge it draws on and the judgments readers make. My longer-term goal is to build language models that help people see possibilities they would otherwise miss.</p>
+      <h3 class="eyebrow">Research themes</h3>
       <div class="themes">
         <article>
           <span class="number">01</span>
-          <h3>Creative generation</h3>
-          <p>How LLMs combine concepts to generate original and diverse ideas.</p>
+          <h3>Generating alternatives</h3>
+          <p>When a model keeps returning to one answer, can we help it explore different ideas while preserving the quality of each response?</p>
+          <a href="#unmode">On-policy unlearning</a>
         </article>
         <article>
           <span class="number">02</span>
-          <h3>Creativity evaluation</h3>
-          <p>Benchmarks and human judgments of creativity.</p>
+          <h3>Judging creativity</h3>
+          <p>Which aspects of a poem can we measure automatically? Where do readers and model judges disagree about what makes it work?</p>
+          <a href="#meter">Persian poetry and evaluation</a>
         </article>
         <article>
           <span class="number">03</span>
-          <h3>Culture &amp; imagination</h3>
-          <p>Persian literature, figurative language, and cultural knowledge in language models.</p>
+          <h3>Culture and imagination</h3>
+          <p>A poet can evoke an entire story with a single name. When does a model recognize the reference, and when can it use that story in a new setting?</p>
+          <a href="#allusions">Literary allusions</a>
         </article>
       </div>
-      <p>My broader work covers multilingual knowledge, model interpretability, and efficient, modular adaptation.</p>
+      <p class="broader">My broader NLP research covers <a href="https://aclanthology.org/2023.acl-long.149/">Transformer interpretability</a>, <a href="https://aclanthology.org/2025.acl-short.54/">modular adaptation</a> and <a href="https://aclanthology.org/2025.naacl-long.631/">cultural knowledge across languages</a>.</p>
     </section>
 
-    <section class="section publications">
+    <section class="section publications" id="publications">
       <div class="wrap">
-        <h2>Publications</h2>
+        <h2>Selected <em>publications</em></h2>
+        <article class="paper" id="meter">
+          <p class="label">Preprint · 2026</p>
+          <div>
+            <h3><a href="https://arxiv.org/abs/2612.26638">Beyond Meter: Benchmarking Formal Compliance, Lexical Diversity, and Aesthetic Quality in Persian Poetry Generation</a></h3>
+            <p class="authors">Melika Nobakhtian, Erfan Ahmadi, Golboo Rashidi, Mohammad Taher Pilehvar, Yadollah Yaghoobzadeh</p>
+            <p>Generated poems and classical poems used new wording at similar rates. Readers rated freshness as the weakest aspect of the generated poetry.</p>
+          </div>
+        </article>
+        <article class="paper" id="unmode">
+          <p class="label">Preprint · 2026</p>
+          <div>
+            <h3><a href="https://www.preprints.org/manuscript/202611.2508">Increasing Response Diversity in LLMs via On-Policy Unlearning</a></h3>
+            <p class="authors">Mehdi Jamalkhah, Yadollah Yaghoobzadeh</p>
+            <p>UNMODE trains a model to give less probability to answers it just sampled. We test whether this helps it find more distinct, useful answers.</p>
+          </div>
+        </article>
+        <article class="paper" id="clin">
+          <p class="label">EMNLP 2026 · Findings</p>
+          <div>
+            <h3><a href="https://aclanthology.org/2026.findings-emnlp.2368/">CLIN: an Objective Framework for Evaluating Creativity in Short Persian Literary Text</a></h3>
+            <p class="authors">Mohammad Reza Modarres, Armin Tourajmehr, Yadollah Yaghoobzadeh, Mohammad Taher Pilehvar</p>
+            <p>Model judges agreed with human readers more closely on originality than on emotional impact. We test simple measures for individual dimensions of creativity.</p>
+          </div>
+        </article>
+        <article class="paper" id="ffe">
+          <p class="label">EACL 2026</p>
+          <div>
+            <h3><a href="https://aclanthology.org/2026.eacl-long.241/">FFE-Hallu: Hallucinations in Fixed Figurative Expressions: A Benchmark of Idioms and Proverbs in the Persian Language</a></h3>
+            <p class="authors">Faezeh Hosseini, Mohammadali Yousefzadeh, Yadollah Yaghoobzadeh</p>
+            <p>Can a model distinguish a Persian proverb from a convincing invention? We test this alongside recall and translation.</p>
+          </div>
+        </article>
+        <article class="paper" id="allusions">
+          <p class="label">EMNLP 2025 · Findings</p>
+          <div>
+            <h3><a href="https://aclanthology.org/2025.findings-emnlp.1403/">Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions</a></h3>
+            <p class="authors">Melika Nobakhtian, Yadollah Yaghoobzadeh, Mohammad Taher Pilehvar</p>
+            <p>Models often knew the story behind a literary reference but missed the allusion when the text offered few clues.</p>
+          </div>
+        </article>
+        <article class="paper" id="literary">
+          <p class="label">EMNLP 2025 · Findings</p>
+          <div>
+            <h3><a href="https://aclanthology.org/2025.findings-emnlp.796/">Evaluating the Creativity of LLMs in Persian Literary Text Generation</a></h3>
+            <p class="authors">Armin Tourajmehr, Mohammad Reza Modarres, Yadollah Yaghoobzadeh</p>
+            <p>Across 20 topics, we examine originality, fluency, flexibility and elaboration in short Persian texts and study how models use literary devices.</p>
+          </div>
+        </article>
         <div class="actions">
-          <a href="https://scholar.google.com/citations?user=TvGqaqAAAAAJ&amp;hl=en">Google Scholar</a>
+          <a href="https://scholar.google.com/citations?user=TvGqaqAAAAAJ&amp;hl=en">Full list on Google Scholar</a>
           <a href="https://aclanthology.org/people/yadollah-yaghoobzadeh/">ACL Anthology</a>
         </div>
       </div>
+    </section>
+
+    <section class="section wrap" id="notes">
+      <h2>Essays and <em>research notes</em></h2>
+      <div class="writing">
+        <article>
+          <p class="label">Essay · December 2026</p>
+          <h3><a href="two-tickets.html">Why did you buy two tickets?</a></h3>
+          <p>One small detail can change a whole story. What would it take to show that a model can carry an idea from one setting to another?</p>
+        </article>
+        <article>
+          <p class="label">Research note · December 2026</p>
+          <h3><a href="freshness.html">New words, familiar poems</a></h3>
+          <p>Our Persian poetry study turned up a gap between the novelty we could count and the freshness readers heard in a poem.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="teaching">
+      <h2>Talks and <em>teaching materials</em></h2>
+      <p>I teach AI and data science to undergraduates, and NLP, foundation models and large language models to graduate students.</p>
+      <div class="materials">
+        <article>
+          <p class="label">WSS · Fall 2026</p>
+          <h3><a href="creativity-talk.html">Understanding Creativity: From Human Cognition to Large Language Models</a></h3>
+          <p>Talk notes and discussion questions on memory, search and creative judgment.</p>
+        </article>
+        <article>
+          <p class="label">Class exercise · 10 minutes</p>
+          <h3><a href="tehran-exercise.html">How many ideas are in three sentences?</a></h3>
+          <p>A bilingual exercise on diversity and originality. Read three lines about Tehran, compare your judgments and try a rewrite.</p>
+        </article>
+        <article>
+          <p class="label">ACL 2016 · Slides (PDF)</p>
+          <h3><a href="papers/acl16slides.pdf">Intrinsic Subspace Evaluation of Word Embedding Representations</a></h3>
+          <p>With Hinrich Schütze. How can we test which properties a word representation encodes?</p>
+        </article>
+      </div>
+      <details>
+        <summary>Course history</summary>
+        <ul>
+          <li>Large Language Models (Graduate, Co-Instructor), University of Tehran and TEIAS, Spring 2024–2026.</li>
+          <li>Foundation Models in Natural Language Processing (Graduate), University of Tehran, Fall 2021–2023.</li>
+          <li>Natural Language Processing (Graduate), University of Tehran, Spring 2021.</li>
+          <li>Introduction to Data Science (Undergraduate, Co-Instructor), Spring 2024–2026</li>
+          <li>Artificial Intelligence (Undergraduate), University of Tehran, 2021–2026.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="section wrap" id="group">
+      <h2>Research group and <em>collaboration</em></h2>
+      <div class="writing">
+        <div>
+          <h3>University of Tehran and TeIAS</h3>
+          <p>I supervise undergraduate, master’s and PhD research at the University of Tehran and co-direct the LLM Lab at the Tehran Institute for Advanced Studies (TeIAS).</p>
+          <p>Our projects bring together creative writing, analogical reasoning, model interpretability and human–AI collaboration.</p>
+        </div>
+        <div>
+          <h3>Working together</h3>
+          <p>I welcome questions from students and collaborators in NLP, cognitive science and the arts. Which example of human or machine creativity would you like to explain?</p>
+          <p><a href="#contact">Email me</a> with the example, a question it raises and a few lines about your background. A link to related work is welcome.</p>
+        </div>
+      </div>
+      <details>
+        <summary>Group alumni</summary>
+        <ul>
+          <li>MS: Mohsen Fayyaz, Ali Edalat, Sahar Rajabi, Milad Reisi, Ali Zolnour, Samin Mehdizadeh, Hamed Amiri, Mostafa Masoudi, Sepehr Kamahi, Nikoo Naghavian, Danial Namazi, Mohammadreza Elmi, Faezeh Hosseini, Melika Nobakhtian, Armin Tourajmehr</li>
+          <li>BS: Ehsan Aghazadeh, Sara Tavakoli, Mahdiyar Aliakbar Alavi, Sina Pakseresht, Kasra Karaji, Sepiedeh Rahimian, Tanin Zeraati, Amirhossein Dabiri, Mohammadreza Bakhtiari, Shayan Vassef, Nilufar Mohammadi, Paria Khoshtab, Ali Akhgari, Hadi Babalou, Rashid Ahmadi, Mahdi Nouri</li>
+        </ul>
+      </details>
+
     </section>
 
     <section class="section wrap" id="about">
@@ -102,37 +231,20 @@
       </details>
     </section>
 
-    <section class="section wrap" id="teaching">
-      <h2>Teaching &amp; advising</h2>
-      <p>I teach undergraduate AI and data science and graduate courses in NLP, foundation models, and large language models.</p>
-      <details>
-        <summary>Course history</summary>
-        <ul>
-          <li>Large Language Models (Graduate, Co-Instructor), University of Tehran and TEIAS, Spring 2024-2026.</li>
-          <li>Foundation Models in Natural Language Processing (Graduate), University of Tehran, Fall 2021-2023.</li>
-          <li>Natural Language Processing (Graduate), University of Tehran, Spring 2021.</li>
-          <li>Introduction to Data Science (Undergrad, Co-Instructor), Spring 2024-2026</li>
-          <li>Artificial Intelligence (Undergrad), University of Tehran, 2021-2026.</li>
-        </ul>
-      </details>
-      <details>
-        <summary>Graduated students</summary>
-        <ul>
-          <li>MS: Mohsen Fayyaz, Ali Edalat, Sahar Rajabi, Milad Reisi, Ali Zolnour, Samin Mehdizadeh, Hamed Amiri, Mostafa Masoudi, Sepehr Kamahi, Nikoo Naghavian, Danial Namazi, Mohammadreza Elmi, Faezeh Hosseini, Melika Nobakhtian, Armin Tourajmehr</li>
-          <li>BS: Ehsan Aghazadeh, Sara Tavakoli, Mahdiyar Aliakbar Alavi, Sina Pakseresht, Kasra Karaji, Sepiedeh Rahimian, Tanin Zeraati, Amirhossein Dabiri, Mohammadreza Bakhtiari, Shayan Vassef, Nilufar Mohammadi, Paria Khoshtab, Ali Akhgari, Hadi Babalou, Rashid Ahmadi, Mahdi Nouri</li>
-        </ul>
-      </details>
-    </section>
   </main>
 
-  <footer>
+  <footer id="contact">
     <div class="wrap">
-      <h2>Contact</h2>
-      <p>Yadollah Yaghoobzadeh · <span lang="fa" dir="rtl">یداله یعقوب‌زاده</span><br>
-      Email: y.[last name]@ut.ac.ir</p>
+      <div>
+        <h2>Contact</h2>
+        <p>Yadollah Yaghoobzadeh · <span lang="fa" dir="rtl">یداله یعقوب‌زاده</span><br>
+        y.[last name]@ut.ac.ir</p>
+      </div>
       <div class="actions">
-        <a href="contact.html">Contact page</a>
+        <a href="https://www.linkedin.com/in/yyaghoobzadeh">LinkedIn</a>
         <a href="https://github.com/yyaghoobzadeh">GitHub</a>
+        <a href="https://www.researchgate.net/profile/Yadollah_Yaghoobzadeh">ResearchGate</a>
+        <a href="https://scholar.google.com/citations?user=TvGqaqAAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="yaghoobzadeh_cv.pdf">CV</a>
       </div>
     </div>
